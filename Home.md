@@ -7,7 +7,7 @@ Our initial proposal combines image processing using combinatorial optimization 
 ## Cost Matrix
 A set of images can be simplified into a constrained palette of RGB values which we used to produce a photo mosaic. Similarly, we break down the photo we wish to make a mosaic of into a list of RGB values. In order to find the optimal solution, a combined weighted Euclidean distance formula is used to calculate the colour cost or distances between two RGB values to create an optimal matching between images and tiles of the chosen photo.
 
-![Formula](https://github.com/AleNard/Photomosaic/blob/master/formula.png)
+![Formula](https://github.com/claireforan/photoMosaic/blob/master/formula.png)
 
 Figure 1: Combined Weighted Euclidean Distance formula
 
@@ -18,7 +18,7 @@ The output of this function is a cost matrix which forms the input of our [Numbe
 Our model produces a boolean matrix, which is then flattened into a list of co-ordinates used by the program. The program slots the best matched image (taken from a list of images) against every other match referring to the main photo. 
 
 
-![Numberjack model](https://github.com/AleNard/Photomosaic/blob/master/nj_model.png)
+![Numberjack model](https://github.com/claireforan/photoMosaic/blob/master/nj_model.png)
 
 
 ## Image Processing
@@ -27,11 +27,11 @@ Our model produces a boolean matrix, which is then flattened into a list of co-o
 ## Evaluation
 This approach provides optimal and higher quality solutions, however, a mosaic with a grid of 60x60, will take more time to produce rather than a 20x20. Since the run-time is exponential, we managed to speed up the image manipulation by using pre-made photos.
 
-![Lion before](https://github.com/AleNard/Photomosaic/blob/master/lion1.png)
+![Lion before](https://github.com/claireforan/photoMosaic/blob/master/lion1.png)
 
 Figure 2: Original Photo 
 
-![Lion after](https://github.com/AleNard/Photomosaic/blob/master/lion2.jpg)
+![Lion after](https://github.com/claireforan/photoMosaic/blob/master/lion2.jpg)
 
 Figure 3: Photo Mosaic using 1600 images (40x40)
 
